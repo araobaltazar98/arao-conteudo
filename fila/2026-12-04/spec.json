@@ -1,0 +1,47 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Cases e números",
+      "titulo": "Número sem fonte não é *case*.",
+      "subtitulo": "O que conferir antes de confiar em um resultado de marketing."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "O print com um número grande.",
+      "texto": "Aparece no feed: um faturamento alto, sem período, sem dizer de onde veio nem o que foi medido.\n\nPara quem decide onde investir, esse número não informa *nada*."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "O que conferir",
+      "titulo": "Todo número de case precisa de:",
+      "itens": [
+        "Fonte: de qual clínica ou empresa veio.",
+        "Período: em quanto tempo aconteceu.",
+        "Base: quanto foi investido para chegar lá.",
+        "Medida: se é lead, agendamento ou faturamento."
+      ]
+    },
+    {
+      "tipo": "dado",
+      "kicker": "Um número com as quatro",
+      "numero": "R$ 2 mi",
+      "contexto": "ou mais, faturados em *7 meses* de parceria, com mais de R$ 100 mil em mídia gerenciada no mesmo período.",
+      "fonte": "Instituto Brasileiro de Plástica · 7 meses de parceria"
+    },
+    {
+      "tipo": "frase",
+      "frase": "Resultado sem período, fonte e base é *propaganda*, não prova."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Meça a sua clínica com *fonte*.",
+      "texto": "O diagnóstico mostra os números do seu funil com origem e período.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Antes de confiar em um resultado de marketing, vale fazer quatro perguntas.\n\nDe onde veio o número? Em quanto tempo aconteceu? Quanto foi investido para chegar lá? E o que foi medido: leads, agendamentos ou faturamento? Um print com um valor alto e nenhuma dessas respostas não ajuda quem precisa decidir onde investir.\n\nUm exemplo com as quatro: no Instituto Brasileiro de Plástica, foram mais de R$ 2 milhões faturados em 7 meses de parceria, com mais de R$ 100 mil em mídia gerenciada no mesmo período. Fonte, período, base e medida.\n\nA mesma régua vale para os relatórios da sua clínica. Número sem origem e sem período não sustenta decisão de verba.\n\nSalve para usar na próxima proposta que receber. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

@@ -1,0 +1,47 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "A conta do paciente",
+      "titulo": "A média *esconde* a conta.",
+      "subtitulo": "Custo por paciente precisa ser lido por procedimento."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "O relatório mostra um custo por paciente só.",
+      "texto": "A clínica olha o número do mês, compara com o anterior e conclui que está tudo certo.\n\nMas dentro dessa média há procedimentos que se pagam com folga e outros que consomem verba sem fechar *tratamento*."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Por que separar",
+      "titulo": "Cada procedimento tem a sua conta:",
+      "itens": [
+        "Ticket diferente: uma consulta e uma cirurgia não suportam o mesmo custo.",
+        "Ciclo diferente: alguns pacientes decidem em dias, outros em meses.",
+        "Clique diferente: o custo do anúncio muda de um procedimento para outro.",
+        "Margem diferente: o mesmo custo pode ser lucro em um e prejuízo em outro."
+      ]
+    },
+    {
+      "tipo": "dado",
+      "kicker": "Um exemplo",
+      "numero": "R$ 500",
+      "contexto": "de custo médio por paciente podem juntar R$ 200 em um procedimento e R$ 1.400 em *outro*.",
+      "fonte": "Exemplo ilustrativo"
+    },
+    {
+      "tipo": "frase",
+      "frase": "Uma média boa pode esconder a campanha que *não* se paga."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Separe a conta por *procedimento*.",
+      "texto": "O diagnóstico mostra o custo por paciente de cada linha de atendimento da clínica.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "O custo por paciente da sua clínica é um número só?\n\nÉ comum acompanhar uma média: tudo o que foi investido em mídia dividido por todos os pacientes novos do mês. Ela serve para enxergar a clínica inteira, mas não serve para decidir onde colocar a verba.\n\nCada procedimento tem ticket, ciclo de decisão, custo de anúncio e margem diferentes. O mesmo custo por paciente pode ser lucro em uma cirurgia e prejuízo em uma consulta.\n\nUm exemplo ilustrativo: R$ 500 de custo médio por paciente podem ser a soma de três pacientes a R$ 200 em um procedimento e um paciente a R$ 1.400 em outro. A média parece boa, e uma das campanhas pode não estar se pagando.\n\nSalve para a próxima revisão de verba. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}
