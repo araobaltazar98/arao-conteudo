@@ -1,0 +1,51 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Onde os leads vazam",
+      "titulo": "O lead que ficou no *Direct*.",
+      "subtitulo": "Conversa que não entra no CRM não vira conta nem retorno."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "A conversa começa no Instagram.",
+      "texto": "Alguém vê o anúncio, manda uma mensagem no Direct e pergunta sobre o procedimento.\n\nA recepção responde pelo celular, a conversa esfria e o contato nunca é registrado. Para o relatório, esse lead não *existiu*."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "O que se perde",
+      "titulo": "Sem registro, a clínica perde:",
+      "itens": [
+        "A origem: não dá para saber qual campanha trouxe o contato.",
+        "O retorno: ninguém chama de novo quem parou de responder.",
+        "A conta: o custo por paciente é calculado com dados incompletos.",
+        "O histórico: se a pessoa volta meses depois, a conversa começa do zero."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Os ajustes",
+      "titulo": "Como fechar esse vazamento:",
+      "itens": [
+        "Todo contato do Direct entra no CRM no mesmo dia.",
+        "Cada registro leva a origem: anúncio, perfil ou indicação.",
+        "Conversas sem resposta entram numa lista de retorno.",
+        "Uma vez por semana, compare mensagens recebidas com leads registrados."
+      ]
+    },
+    {
+      "tipo": "frase",
+      "frase": "Lead que não foi registrado não pode ser *acompanhado*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Conte as conversas que ficaram de *fora*.",
+      "texto": "O diagnóstico compara os contatos recebidos com os que chegaram ao CRM.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Quantas conversas do Direct da sua clínica nunca chegaram ao CRM?\n\nO caminho é comum: a pessoa vê o anúncio, manda uma mensagem no Instagram, a recepção responde pelo celular e a conversa esfria. O contato não é registrado em lugar nenhum.\n\nSem esse registro no CRM (o sistema onde a clínica guarda cada contato e a etapa em que ele está), a clínica perde a origem do lead, a chance de retomar a conversa e o histórico para quando essa pessoa voltar. E o custo por paciente passa a ser calculado com dados incompletos.\n\nO ajuste é de processo: todo contato do Direct entra no CRM no mesmo dia, com a origem marcada, e conversas sem resposta vão para uma lista de retorno. Uma vez por semana, vale comparar mensagens recebidas com leads registrados.\n\nSalve para conferir com a sua recepção. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

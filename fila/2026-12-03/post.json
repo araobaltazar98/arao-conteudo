@@ -1,0 +1,13 @@
+{
+  "tema": "Taxa de comparecimento: a métrica entre o agendamento e o paciente",
+  "status": "aprovado",
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "legenda": "Agendamento não é paciente. Entre os dois existe uma métrica que muita clínica não acompanha: a taxa de comparecimento.\n\nEla responde a uma pergunta simples: de cada 100 consultas agendadas, quantas aconteceram? A conta é dividir os comparecimentos pelos agendamentos do mesmo período.\n\nUm exemplo ilustrativo: 100 agendamentos e 70 comparecimentos dão 70% de comparecimento. Os outros 30 horários custaram anúncio e atendimento e não viraram consulta.\n\nSeparar essa taxa por origem (anúncio, indicação, retorno) mostra se o problema está no tipo de lead ou na confirmação da agenda. E deixa o custo por paciente mais próximo da realidade.\n\nSalve para calcular com os números da sua agenda. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

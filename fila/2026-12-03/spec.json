@@ -1,0 +1,47 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Educação",
+      "titulo": "Agendar não é *comparecer*.",
+      "subtitulo": "Taxa de comparecimento: a métrica que fica no meio do funil."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "A agenda parece cheia na segunda-feira.",
+      "texto": "Na sexta, parte dos horários ficou vazia. O anúncio trouxe o lead, a recepção agendou e o paciente não veio.\n\nSem medir o comparecimento, essa perda some entre o agendamento e o *faturamento*."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Como calcular",
+      "titulo": "A conta é simples:",
+      "itens": [
+        "Conte os agendamentos do período.",
+        "Conte quantos desses pacientes compareceram.",
+        "Divida os comparecimentos pelos agendamentos.",
+        "Separe por origem: anúncio, indicação e retorno."
+      ]
+    },
+    {
+      "tipo": "dado",
+      "kicker": "Um exemplo",
+      "numero": "70%",
+      "contexto": "de comparecimento em 100 agendamentos: 30 horários custaram anúncio e não viraram *consulta*.",
+      "fonte": "Exemplo ilustrativo"
+    },
+    {
+      "tipo": "frase",
+      "frase": "Agendamento que não comparece também entra no custo por *paciente*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Meça quem *chega*.",
+      "texto": "O diagnóstico mostra o comparecimento por origem e onde a agenda perde pacientes.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Agendamento não é paciente. Entre os dois existe uma métrica que muita clínica não acompanha: a taxa de comparecimento.\n\nEla responde a uma pergunta simples: de cada 100 consultas agendadas, quantas aconteceram? A conta é dividir os comparecimentos pelos agendamentos do mesmo período.\n\nUm exemplo ilustrativo: 100 agendamentos e 70 comparecimentos dão 70% de comparecimento. Os outros 30 horários custaram anúncio e atendimento e não viraram consulta.\n\nSeparar essa taxa por origem (anúncio, indicação, retorno) mostra se o problema está no tipo de lead ou na confirmação da agenda. E deixa o custo por paciente mais próximo da realidade.\n\nSalve para calcular com os números da sua agenda. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}
