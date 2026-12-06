@@ -1,0 +1,47 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Educação",
+      "titulo": "Conversão não é sempre *paciente*.",
+      "subtitulo": "O que essa palavra significa no painel de anúncios."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "O painel mostra muitas conversões.",
+      "texto": "A recepção diz que não viu esse movimento. A agência diz que o número está certo.\n\nOs dois podem ter razão. Para a plataforma, conversão é qualquer *ação* que alguém configurou para ser contada."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "O que pode estar ali",
+      "titulo": "Uma conversão pode ser:",
+      "itens": [
+        "Um clique no botão do WhatsApp, mesmo sem mensagem enviada.",
+        "Um formulário preenchido, mesmo com telefone errado.",
+        "Uma ligação iniciada, mesmo sem ninguém atender.",
+        "Uma consulta agendada, se o CRM (o registro dos contatos) estiver conectado."
+      ]
+    },
+    {
+      "tipo": "dado",
+      "kicker": "Um exemplo",
+      "numero": "100",
+      "contexto": "conversões no painel: 60 cliques no WhatsApp e 40 formulários. Quantos viraram *paciente*? O painel, sozinho, não diz.",
+      "fonte": "Exemplo ilustrativo"
+    },
+    {
+      "tipo": "frase",
+      "frase": "Antes de comemorar a conversão, pergunte o que foi *contado*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Dê nome a cada *conversão*.",
+      "texto": "O diagnóstico confere o que as suas campanhas contam e o que fica de fora.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Conversão é uma das palavras mais usadas nos relatórios de marketing, e uma das menos explicadas.\n\nPara a plataforma de anúncios, conversão é uma ação que alguém configurou para ser contada. Pode ser um clique no botão do WhatsApp, um formulário, uma ligação ou uma consulta agendada. Todas aparecem com o mesmo nome no painel.\n\nPor isso o relatório pode mostrar 100 conversões (exemplo ilustrativo) enquanto a recepção conta bem menos contatos. Ninguém está necessariamente errado: cada um está contando uma coisa diferente.\n\nTrês perguntas para fazer a quem cuida das campanhas: quais ações contam como conversão hoje? Alguma delas é contada duas vezes? O agendamento e o paciente que fechou voltam para a plataforma?\n\nA última é a que aproxima o anúncio da cadeira. Quando a plataforma recebe essa informação, ela pode buscar pessoas mais parecidas com quem vira paciente, e não só com quem clica.\n\nSalve para a próxima reunião com a agência. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

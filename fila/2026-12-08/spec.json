@@ -1,0 +1,50 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Onde os leads vazam",
+      "titulo": "A clínica fecha. O anúncio *continua*.",
+      "subtitulo": "O que acontece com o lead que chega no recesso."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "27 de dezembro, à tarde.",
+      "texto": "Uma pessoa de folga finalmente pesquisa o tratamento que adiou o ano todo. Ela clica no anúncio e manda mensagem.\n\nA recepção volta em janeiro. Quando alguém responde, ela pode já ter marcado em *outro lugar*."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Por que vaza",
+      "titulo": "O recesso abre três falhas:",
+      "itens": [
+        "A campanha roda como se a clínica estivesse aberta.",
+        "A mensagem automática não diz quando alguém responde.",
+        "Na volta, os contatos antigos ficam embaixo dos novos."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Antes de fechar",
+      "titulo": "O que deixar combinado:",
+      "itens": [
+        "Decida campanha por campanha: manter, reduzir ou pausar.",
+        "Informe na mensagem automática a data de retorno.",
+        "Defina quem olha os contatos, mesmo uma vez por dia.",
+        "Reserve a primeira manhã da volta para a *fila* do recesso."
+      ]
+    },
+    {
+      "tipo": "frase",
+      "frase": "O recesso é da equipe. A decisão do paciente não tira *folga*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Combine antes quem *responde*.",
+      "texto": "O diagnóstico mostra em que momentos a clínica recebe contatos e não responde.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "O que acontece com o lead que procura a sua clínica entre o Natal e o Ano-Novo?\n\nA clínica fecha, mas a campanha costuma ficar no ar. Quem está de folga tem tempo para pesquisar, comparar e mandar mensagem. Do outro lado, ninguém responde até janeiro.\n\nNão existe uma resposta única sobre manter ou pausar anúncios no recesso. Depende de haver alguém para atender. Pagar por contatos que vão esperar muitos dias é um vazamento de leads com data marcada.\n\nQuatro combinados resolvem boa parte: decidir campanha por campanha, informar a data de retorno na mensagem automática, definir quem olha os contatos e reservar a primeira manhã da volta para a fila que se formou.\n\nEnvie para quem cuida da recepção antes de fechar a agenda do ano. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}
