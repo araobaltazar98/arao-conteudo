@@ -1,0 +1,48 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "A conta do paciente",
+      "titulo": "A verba não é o custo *inteiro*.",
+      "subtitulo": "O que falta somar no custo por paciente da clínica."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "A conta é feita só com o gasto do anúncio.",
+      "texto": "No fim do mês, a clínica divide a verba de mídia pelo número de pacientes novos e guarda o resultado.\n\nO número sai menor do que a realidade, porque parte do que trouxe esses pacientes ficou *fora* da divisão."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "O que somar",
+      "titulo": "O custo completo inclui:",
+      "itens": [
+        "Mídia: o valor investido nas plataformas.",
+        "Gestão: agência, gestor ou equipe interna.",
+        "Produção: fotos, vídeos e páginas do mês.",
+        "Atendimento: as horas de quem responde os leads.",
+        "Ferramentas: CRM (o registro dos contatos), agenda e telefonia."
+      ]
+    },
+    {
+      "tipo": "dado",
+      "kicker": "Um exemplo",
+      "numero": "R$ 750",
+      "contexto": "por paciente, e não R$ 500. São R$ 20 mil de mídia mais R$ 10 mil dos *outros custos*, divididos por 40 pacientes.",
+      "fonte": "Exemplo ilustrativo"
+    },
+    {
+      "tipo": "frase",
+      "frase": "Custo que fica fora da planilha continua saindo do *caixa*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Refaça a conta com *tudo* dentro.",
+      "texto": "O diagnóstico mostra o custo por paciente da clínica, etapa por etapa.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "O custo por paciente da sua clínica inclui só a verba de anúncio?\n\nEssa é a versão mais comum da conta: mídia dividida por pacientes novos. Ela serve para comparar campanhas entre si, mas não mostra quanto a clínica gastou para trazer cada paciente.\n\nPara isso, entram também a gestão das campanhas, a produção de fotos, vídeos e páginas, as horas de quem atende os leads e as ferramentas, como o CRM, o sistema que registra cada contato.\n\nUm exemplo ilustrativo: R$ 20 mil de mídia e 40 pacientes dão R$ 500 por paciente. Com mais R$ 10 mil dos outros custos, o valor passa a R$ 750. O anúncio é o mesmo. O que mudou foi a conta.\n\nVale acompanhar os dois números, com nomes diferentes: um para decidir sobre campanhas, outro para decidir sobre o negócio.\n\nSalve para o fechamento do mês. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

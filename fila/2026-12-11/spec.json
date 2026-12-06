@@ -1,0 +1,47 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Cases e números",
+      "titulo": "Verbas diferentes, a mesma *conta*.",
+      "subtitulo": "O que não muda quando o investimento muda de tamanho."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "Os dois cenários",
+      "titulo": "De um lado, mais de R$ 1 milhão por mês.",
+      "texto": "É a mídia sob minha gestão no Instituto Pedro Ruiz, há 2 anos.\n\nDo outro, o Instituto Brasileiro de Plástica: mais de R$ 100 mil gerenciados ao longo de *7 meses* de parceria."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "O que não muda",
+      "titulo": "Em qualquer verba, preciso saber:",
+      "itens": [
+        "De onde veio cada lead.",
+        "Em que etapa do atendimento ele está.",
+        "Quanto custou cada paciente, e não só cada contato.",
+        "Quanto do faturamento pode ser ligado à mídia."
+      ]
+    },
+    {
+      "tipo": "dado",
+      "kicker": "Onde a conta termina",
+      "numero": "R$ 2 mi",
+      "contexto": "ou mais, faturados em 7 meses de parceria. É no *faturamento* que a leitura termina, não no lead.",
+      "fonte": "Instituto Brasileiro de Plástica · 7 meses de parceria"
+    },
+    {
+      "tipo": "frase",
+      "frase": "O tamanho da verba muda o ritmo. Não muda a *pergunta*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Faça a pergunta na *sua* verba.",
+      "texto": "O diagnóstico mostra quanto custa o seu paciente com o investimento que você já tem.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "O que uma conta de mais de R$ 1 milhão por mês tem em comum com uma de verba bem menor?\n\nTrabalho com os dois cenários. No Instituto Pedro Ruiz (IPR Blefaroplastia), são mais de R$ 1 milhão por mês em mídia sob gestão, há 2 anos. No Instituto Brasileiro de Plástica, foram mais de R$ 100 mil gerenciados e mais de R$ 2 milhões faturados em 7 meses de parceria.\n\nO que muda com a verba é o ritmo: a quantidade de campanhas, a frequência da revisão e o tempo que um erro pode esperar.\n\nO que não muda é a pergunta. De onde veio o lead, em que etapa ele está, quanto custou o paciente e quanto do faturamento pode ser ligado à mídia.\n\nSão clínicas, períodos e investimentos diferentes, então um número não serve de previsão para o outro, nem para a sua clínica. O que dá para levar é a forma de medir.\n\nSalve para revisar os números da sua clínica. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

@@ -1,0 +1,31 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Bastidores do método",
+      "titulo": "Antes de planejar, eu *fecho* o ano.",
+      "subtitulo": "A ordem da análise antes de definir a verba de janeiro."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "A ordem",
+      "titulo": "O que reviso, nesta sequência:",
+      "itens": [
+        "Investimento do ano, mês a mês e por canal.",
+        "Pacientes de cada origem, incluindo os sem origem.",
+        "Custo por paciente: melhor e pior mês, e o porquê.",
+        "A etapa do funil onde mais contatos pararam.",
+        "Uma única correção para começar janeiro."
+      ]
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "O plano começa no que foi *medido*.",
+      "texto": "O diagnóstico organiza os números do ano antes de você definir a próxima verba.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "A verba de janeiro começa a ser decidida em dezembro, com os números do ano na mesa.\n\nAntes de falar em plano, sigo uma ordem. Primeiro, o investimento mês a mês e por canal. Depois, os pacientes de cada origem, incluindo os que ficaram sem origem registrada, porque eles mostram o tamanho do que não foi medido.\n\nEm seguida, o custo por paciente no melhor e no pior mês. A diferença entre os dois costuma ensinar mais do que a média. Pode ter sido a campanha, a época do ano ou uma mudança no atendimento.\n\nPor fim, a etapa do funil onde mais contatos pararam. Dela sai uma correção, só uma, para começar janeiro. Com muitas mudanças ao mesmo tempo, fica difícil saber qual funcionou.\n\nSalve para o fechamento do ano da sua clínica. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}
