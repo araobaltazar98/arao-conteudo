@@ -1,0 +1,13 @@
+{
+  "tema": "API de Conversões do Meta e o paciente que fechou",
+  "status": "aprovado",
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "legenda": "A sua campanha no Meta sabe quais leads viraram pacientes?\n\nNa maioria das clínicas, não. O pixel, um código instalado no site, avisa o Meta quando alguém preenche o formulário. O agendamento, a consulta e o tratamento fechado ficam no CRM, o sistema onde a recepção registra cada contato, e não voltam para a plataforma.\n\nA API de Conversões resolve essa parte: é uma forma de enviar eventos direto do servidor ou do CRM para o Meta. Assim, a campanha pode aprender com quem agendou e fechou, não só com quem preencheu um formulário.\n\nNo carrossel: os três termos que você precisa entender e o caminho para começar.\n\nSalve e leve a pergunta para a sua equipe ou agência: quais eventos chegam hoje ao Meta? O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

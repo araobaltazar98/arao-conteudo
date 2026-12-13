@@ -1,0 +1,23 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Lead não é paciente",
+      "titulo": "Trocar o anúncio raramente *resolve*.",
+      "subtitulo": "Quando os pacientes não vêm, o primeiro suspeito costuma ser o errado."
+    },
+    {
+      "tipo": "frase",
+      "frase": "Antes de trocar o criativo, confira o que acontece depois do *clique*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Olhe a jornada antes da campanha.",
+      "texto": "Resposta, agendamento, comparecimento e fechamento. O vazamento costuma estar em uma dessas etapas.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Os pacientes pararam de vir. A primeira reação é trocar o anúncio.\n\nÀs vezes é o anúncio. Mas com frequência a campanha continua trazendo leads e o problema está depois do clique: a resposta demorou, o agendamento não foi confirmado, o paciente faltou e ninguém remarcou, o orçamento foi enviado e ficou sem retorno.\n\nTrocar o criativo nesses casos muda a parte que estava funcionando e deixa intacta a que estava vazando.\n\nAntes de mexer na campanha, confira a jornada inteira, do clique à cadeira. Se quiser fazer isso com método, o diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

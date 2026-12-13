@@ -1,0 +1,31 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Bastidores do método",
+      "titulo": "O plano de janeiro começa em *dezembro*.",
+      "subtitulo": "A ordem que sigo para planejar o primeiro mês do ano."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "A ordem",
+      "titulo": "Antes de definir a verba:",
+      "itens": [
+        "Revisar o custo por paciente de cada canal no ano.",
+        "Conferir a agenda de janeiro: dias de atendimento e capacidade.",
+        "Definir quantos pacientes novos a clínica consegue atender.",
+        "Calcular a verba a partir dessa meta, de trás para frente.",
+        "Checar se a recepção está pronta para responder no volume previsto."
+      ]
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Janeiro sem plano vira *tentativa*.",
+      "texto": "Salve para a reunião de planejamento da clínica.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "O plano de janeiro começa em dezembro.\n\nA ordem que sigo para planejar o primeiro mês do ano de uma clínica: revisar o custo por paciente de cada canal, conferir a agenda e a capacidade de atendimento, definir quantos pacientes novos a clínica consegue receber, calcular a verba a partir dessa meta e, por fim, checar se a recepção está pronta para o volume previsto.\n\nA verba vem depois das outras quatro respostas, não antes. Começar pelo valor do investimento é decidir o fim da conta sem conhecer o começo.\n\nSalve para a reunião de planejamento da sua clínica. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}
