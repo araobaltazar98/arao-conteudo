@@ -1,0 +1,47 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "A conta do paciente",
+      "titulo": "Cada canal tem o seu *custo*.",
+      "subtitulo": "Google, Meta e indicação medidos com a mesma régua."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "Um número só para a clínica inteira.",
+      "texto": "No fechamento do mês, a clínica soma a verba de todos os canais e divide pelo total de pacientes novos.\n\nO resultado parece saudável. Mas ele mistura o canal que traz pacientes a um custo baixo com o canal que quase não traz *nenhum*."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Como separar",
+      "titulo": "Para ter o custo por canal:",
+      "itens": [
+        "Registrar no CRM, o sistema onde a recepção anota cada contato, a origem de todo lead.",
+        "Marcar quem agendou, quem compareceu e quem fechou.",
+        "Dividir o gasto de cada canal só pelos pacientes que vieram dele.",
+        "Comparar os canais pelo custo por paciente, não pelo volume de leads."
+      ]
+    },
+    {
+      "tipo": "dado",
+      "kicker": "Um exemplo",
+      "numero": "R$ 300 e R$ 900",
+      "contexto": "por paciente em dois canais da mesma clínica. Juntos, a média de R$ 500 esconde a *diferença*.",
+      "fonte": "Exemplo ilustrativo"
+    },
+    {
+      "tipo": "frase",
+      "frase": "A média protege o canal que não *funciona*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Você sabe quanto custa o paciente de *cada* canal?",
+      "texto": "Salve para o próximo fechamento do mês e separe a conta por origem.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Você sabe quanto custa um paciente vindo do Google, do Meta e da indicação?\n\nA maioria das clínicas calcula um número só: a verba total dividida pelo total de pacientes novos. Esse número serve para o caixa, mas não serve para decidir onde investir.\n\nUm exemplo ilustrativo: um canal traz pacientes a R$ 300, outro a R$ 900. A média dá R$ 500 e parece boa. Enquanto isso, a verba continua dividida entre os dois como se custassem o mesmo.\n\nPara separar, cada lead precisa ter a origem registrada no CRM, o sistema onde a recepção anota cada contato, e cada etapa precisa ser marcada: agendou, compareceu, fechou.\n\nSalve para o próximo fechamento do mês. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

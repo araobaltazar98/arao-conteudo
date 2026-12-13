@@ -1,0 +1,51 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Onde os leads vazam",
+      "titulo": "O formulário que ninguém *lê*.",
+      "subtitulo": "O lead do site que chega e fica parado numa caixa de entrada."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "Terça, 10h. Um paciente preenche o formulário.",
+      "texto": "Ele deixa nome, telefone e o procedimento que procura. A mensagem vai para um e-mail que a recepção abre uma vez por semana, quando lembra.\n\nNa sexta, alguém liga. O paciente já agendou em *outra* clínica."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Por que acontece",
+      "titulo": "As causas mais comuns:",
+      "itens": [
+        "O formulário foi configurado por quem fez o site, não por quem atende.",
+        "O e-mail de destino é de alguém que saiu da clínica.",
+        "A recepção trabalha no WhatsApp e não olha outro canal.",
+        "Ninguém confere se o lead do site entrou no CRM."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Os ajustes",
+      "titulo": "Como fechar o vazamento:",
+      "itens": [
+        "Enviar cada formulário direto para o CRM ou para o WhatsApp da recepção.",
+        "Definir quem responde e em quanto tempo.",
+        "Fazer um envio de teste por mês e cronometrar a resposta.",
+        "Comparar os leads do site no Google Ads com os registrados no CRM."
+      ]
+    },
+    {
+      "tipo": "frase",
+      "frase": "O anúncio funcionou. O lead chegou. Só não havia ninguém do *outro lado*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Faça o teste hoje.",
+      "texto": "Preencha o formulário do seu site e veja quanto tempo a clínica leva para responder.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Para onde vai o formulário preenchido no site da sua clínica?\n\nEm muitas clínicas, ele cai num e-mail que ninguém acompanha. Foi configurado por quem fez o site, às vezes aponta para alguém que nem trabalha mais lá, e a recepção, que vive no WhatsApp, não olha outro canal.\n\nO resultado aparece no relatório como lead gerado. Na prática, é um paciente que procurou a clínica, esperou e agendou em outro lugar.\n\nO ajuste é simples: mandar o formulário direto para o CRM ou para o WhatsApp da recepção, definir quem responde e em quanto tempo, e testar uma vez por mês.\n\nFaça o teste hoje: preencha o seu próprio formulário e cronometre a resposta. Se quiser mapear os outros pontos onde o lead some, o diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}
