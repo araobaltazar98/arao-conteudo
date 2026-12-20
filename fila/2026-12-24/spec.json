@@ -1,0 +1,46 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Educação",
+      "titulo": "Quantos dos seus leads *agendam*?",
+      "subtitulo": "Taxa de agendamento, explicada com um exemplo de clínica."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "Entre o lead e a agenda existe uma etapa.",
+      "texto": "A campanha entrega o contato. A recepção conversa, responde dúvidas e oferece um horário.\n\nA taxa de agendamento mede quantos desses contatos saem da conversa com uma consulta *marcada*."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Como calcular",
+      "titulo": "A conta em três passos:",
+      "itens": [
+        "Defina o período, por exemplo, o mês.",
+        "Conte os leads recebidos e os agendamentos feitos a partir deles.",
+        "Divida agendamentos por leads e multiplique por 100."
+      ]
+    },
+    {
+      "tipo": "dado",
+      "kicker": "Exemplo",
+      "numero": "30%",
+      "contexto": "de taxa de agendamento: 200 leads no mês e 60 consultas *marcadas*.",
+      "fonte": "Exemplo ilustrativo"
+    },
+    {
+      "tipo": "frase",
+      "frase": "Taxa de agendamento baixa raramente se resolve no *anúncio*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Você sabe a taxa de agendamento da sua clínica?",
+      "texto": "Salve e faça a conta com o último mês fechado.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Quantos dos leads da sua clínica saem da conversa com uma consulta marcada?\n\nEssa é a taxa de agendamento: a métrica que fica entre o lead que a campanha entrega e a agenda da clínica. Para calcular, escolha um período, conte os leads recebidos e os agendamentos feitos a partir deles, divida um pelo outro e multiplique por 100.\n\nUm exemplo ilustrativo: 200 leads no mês e 60 consultas marcadas dão 30% de taxa de agendamento.\n\nQuando esse número está baixo, o problema costuma estar no tempo de resposta, no roteiro de atendimento ou no acompanhamento, e não no anúncio.\n\nSalve e faça a conta com o último mês fechado. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

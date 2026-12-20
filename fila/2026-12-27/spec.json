@@ -1,0 +1,31 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Bastidores do método",
+      "titulo": "Antes da análise, os *registros*.",
+      "subtitulo": "O que peço à clínica antes de olhar qualquer campanha."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "O que peço",
+      "titulo": "Para a primeira análise:",
+      "itens": [
+        "Acesso às contas de anúncio, com o histórico dos últimos meses.",
+        "A lista de leads do período, com a origem de cada um.",
+        "Agendamentos e comparecimentos do mesmo período.",
+        "Tratamentos fechados e o valor de cada um.",
+        "Como a recepção registra o primeiro contato hoje."
+      ]
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Sem registro, a análise vira *opinião*.",
+      "texto": "Salve para organizar os dados da clínica em janeiro.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Antes de olhar qualquer campanha, peço à clínica os registros.\n\nA lista: acesso às contas de anúncio com o histórico dos últimos meses, os leads do período com a origem de cada um, agendamentos e comparecimentos, tratamentos fechados com o valor de cada um e a forma como a recepção registra o primeiro contato hoje.\n\nCom isso dá para seguir o caminho do clique à cadeira e encontrar onde o funil perde pacientes. Sem esses dados, qualquer análise vira opinião sobre o anúncio.\n\nSalve para organizar os dados da sua clínica em janeiro. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

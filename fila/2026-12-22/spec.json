@@ -1,0 +1,51 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Onde os leads vazam",
+      "titulo": "\"Me chama depois\" é um lead *esquecido*.",
+      "subtitulo": "O retorno combinado que ninguém agenda."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "A conversa termina em espera.",
+      "texto": "A paciente pergunta sobre o tratamento, recebe as informações e responde: vou ver minha agenda e te chamo depois.\n\nA recepção aguarda. Ninguém anota a data do retorno. Duas semanas depois, a conversa está lá embaixo no WhatsApp, *parada*."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Por que acontece",
+      "titulo": "Onde o retorno se perde:",
+      "itens": [
+        "A conversa fica só no WhatsApp, fora do CRM.",
+        "Não existe etapa \"retornar em\" no funil.",
+        "Ninguém é responsável pelo contato seguinte.",
+        "A recepção prioriza quem está chamando agora."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "kicker": "O ajuste",
+      "titulo": "O que muda na rotina:",
+      "itens": [
+        "Registrar o lead no CRM com a data combinada.",
+        "Criar uma etapa própria para retornos pendentes.",
+        "Definir quem faz o contato e em quanto tempo.",
+        "Revisar os retornos atrasados toda semana."
+      ]
+    },
+    {
+      "tipo": "frase",
+      "frase": "Lead que pediu tempo não desistiu. Só ficou sem *data*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Quantos retornos estão parados no seu WhatsApp?",
+      "texto": "Esse lead já foi pago pela campanha.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Quantos leads da sua clínica estão esperando um retorno que ninguém agendou?\n\nA cena é comum: a paciente recebe as informações do tratamento e responde que vai ver a agenda e chama depois. A conversa fica no WhatsApp, ninguém registra a data e o contato se perde entre as mensagens novas.\n\nIsso acontece quando a conversa não entra no CRM, quando não há uma etapa para retornos pendentes e quando ninguém é responsável pelo próximo contato.\n\nO ajuste é simples: registrar o lead com a data combinada, criar uma etapa própria para retornos, definir quem faz o contato e revisar os atrasados toda semana. Esse lead já foi pago pela campanha.\n\nSalve para revisar com a recepção. O diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}

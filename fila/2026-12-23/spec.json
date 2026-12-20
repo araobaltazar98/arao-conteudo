@@ -1,0 +1,23 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Lead não é paciente",
+      "titulo": "O custo por lead do vizinho não é *régua*.",
+      "subtitulo": "Por que comparar clínicas pelo lead engana."
+    },
+    {
+      "tipo": "frase",
+      "frase": "O seu custo por lead só faz sentido ao lado do seu custo por *paciente*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Compare a sua clínica com ela mesma.",
+      "texto": "Mês a mês, do clique à cadeira.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "\"Qual é um bom custo por lead para clínica?\" é uma pergunta comum, e a resposta honesta é: depende do que acontece depois do lead.\n\nDuas clínicas podem pagar o mesmo valor por lead e ter custos por paciente muito diferentes. Muda o ticket, o procedimento, a velocidade da recepção, a taxa de comparecimento e o acompanhamento do orçamento.\n\nPor isso, comparar o seu custo por lead com o de outra clínica diz pouco. A comparação útil é a sua clínica com ela mesma, mês a mês, olhando o lead e o paciente juntos.\n\nSe quiser montar essa régua para a sua clínica, o diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}
