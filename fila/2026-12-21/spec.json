@@ -1,0 +1,46 @@
+{
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "A conta do paciente",
+      "titulo": "O lead que não vira paciente também *custa*.",
+      "subtitulo": "A parte da verba que o custo por lead não mostra."
+    },
+    {
+      "tipo": "texto",
+      "kicker": "A cena",
+      "titulo": "O relatório mostra o lead barato.",
+      "texto": "A clínica olha o custo por lead e considera o mês bom.\n\nO que não aparece: a maior parte desses leads nunca agendou. A verba deles foi paga do mesmo jeito e entra no custo de quem *virou* paciente."
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Para enxergar",
+      "titulo": "Três números lado a lado:",
+      "itens": [
+        "Verba do mês, somando todas as campanhas.",
+        "Leads recebidos no mesmo período.",
+        "Pacientes que fecharam tratamento vindos desses leads."
+      ]
+    },
+    {
+      "tipo": "dado",
+      "kicker": "A conta",
+      "numero": "R$ 500",
+      "contexto": "por paciente: R$ 10 mil de verba, 200 leads a R$ 50 cada e 20 pacientes. Os outros 180 leads também foram *pagos*.",
+      "fonte": "Exemplo ilustrativo"
+    },
+    {
+      "tipo": "frase",
+      "frase": "Todo lead perdido é pago pelo paciente que *chegou*."
+    },
+    {
+      "tipo": "cta",
+      "kicker": "Próximo passo",
+      "titulo": "Você sabe quantos dos seus leads viram paciente?",
+      "texto": "Esse número decide se o lead barato é mesmo barato.",
+      "botao": "Diagnóstico do funil · link na bio"
+    }
+  ],
+  "legenda": "Quanto custa o lead que não vira paciente?\n\nO custo por lead costuma ser o número mais comentado do relatório. Ele mostra quanto a clínica pagou por cada contato, mas não mostra quantos desses contatos chegaram à cadeira.\n\nUm exemplo ilustrativo: R$ 10 mil de verba, 200 leads a R$ 50 cada e 20 pacientes no fim do mês. O custo por paciente é R$ 500. Os outros 180 leads também foram pagos, e esse valor entra na conta de quem fechou tratamento.\n\nPor isso, colocar verba, leads e pacientes lado a lado diz mais do que qualquer custo por lead isolado.\n\nSe quiser fazer essa conta com os números da sua clínica, o diagnóstico do funil está no link da bio.\n\n#marketingmedico #gestaodeclinicas #trafegopago #marketingparaclinicas"
+}
